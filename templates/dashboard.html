@@ -1,0 +1,86 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Customer Analytics Dashboard</title>
+
+    <link rel="stylesheet"
+    href="{{ url_for('static', filename='css/style.css') }}">
+</head>
+<body>
+
+<div class="container">
+
+    <h1>Customer Analytics Dashboard</h1>
+    <p style="text-align:center;">Customer Retention Analysis</p>
+
+    <div class="stats">
+
+        <div class="card">
+            <h3>Total Customers</h3>
+            <h2>{{ total }}</h2>
+        </div>
+
+        <div class="card">
+            <h3>Retained Customers</h3>
+            <h2>{{ retained }}</h2>
+        </div>
+
+        <div class="card">
+            <h3>Churned Customers</h3>
+            <h2>{{ churned }}</h2>
+        </div>
+
+        <div class="card">
+            <h3>Churn Rate</h3>
+            <h2>{{ churn_rate }}%</h2>
+        </div>
+
+        <div class="card">
+            <h3>Retention Rate</h3>
+            <h2>{{ retention_rate }}%</h2>
+        </div>
+
+        <div class="card">
+            <h3>Monthly Revenue at Risk</h3>
+            <h2>₹{{ monthly_revenue_at_risk }}</h2>
+        </div>
+
+    </div>
+
+    <h2>Customer Churn Distribution</h2>
+
+    <img src="{{ url_for('static', filename='churn_distribution.png') }}"
+         width="100%" alt="Customer Churn Graph">
+         <h2>Contract Type vs Customer Churn</h2>
+<img src="{{ url_for('static', filename='contract_churn.png') }}"
+     width="100%" alt="Contract Churn">
+
+<h2>Monthly Charges Analysis</h2>
+<img src="{{ url_for('static', filename='monthly_charges.png') }}"
+     width="100%" alt="Monthly Charges">
+
+<h2>Customer Tenure Analysis</h2>
+<img src="{{ url_for('static', filename='tenure_churn.png') }}"
+     width="100%" alt="Tenure Churn">
+
+<h2>Payment Method Analysis</h2>
+<img src="{{ url_for('static', filename='payment_churn.png') }}"
+     width="100%" alt="Payment Method">
+
+<h2>Customer Data Correlation</h2>
+<img src="{{ url_for('static', filename='correlation_heatmap.png') }}"
+     width="100%" alt="Correlation Heatmap">
+
+    <br><br>
+
+    <a href="/" class="btn">Home</a>
+    <a href="/predict" class="btn">Predict Customer Churn</a>
+    <a href="/bulk-predict" class="btn">Bulk Prediction</a>
+
+</div>
+
+</body>
+</html>

@@ -1,0 +1,193 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Project Documentation | Customer Retention AI</title>
+
+    <link rel="stylesheet"
+    href="{{ url_for('static', filename='css/style.css') }}">
+</head>
+
+<body>
+
+<div class="container">
+
+    <h1>Project Documentation</h1>
+
+    <p style="text-align:center;">
+        Customer Retention Prediction System Using Machine Learning
+    </p>
+
+    <hr>
+
+    <h2>1. Project Overview</h2>
+
+    <p>
+        Customer Retention Prediction System is an AI and Machine
+        Learning based web application designed to predict whether
+        a customer is likely to continue using a company's services
+        or leave the company.
+    </p>
+
+    <p>
+        The system analyzes customer information such as tenure,
+        monthly charges, contract type, payment method and service
+        usage to identify customers who may leave.
+    </p>
+
+    <h2>2. Project Objectives</h2>
+
+    <ul>
+        <li>Predict customer churn using Machine Learning.</li>
+        <li>Identify customers who have a high risk of leaving.</li>
+        <li>Analyze customer behavior and retention patterns.</li>
+        <li>Help businesses understand customer churn.</li>
+        <li>Provide suggestions to improve customer retention.</li>
+    </ul>
+
+    <h2>3. How Does the System Work?</h2>
+
+    <p>
+        First, customer data is collected from the dataset.
+        The data is cleaned and prepared before training the
+        Machine Learning model.
+    </p>
+
+    <p>
+        The trained model analyzes customer information and
+        predicts the probability of customer churn.
+    </p>
+
+    <ol>
+        <li>Customer Dataset Collection</li>
+        <li>Exploratory Data Analysis</li>
+        <li>Data Cleaning and Preprocessing</li>
+        <li>Machine Learning Model Training</li>
+        <li>Model Evaluation</li>
+        <li>Customer Churn Prediction</li>
+        <li>Retention Recommendations</li>
+    </ol>
+
+    <h2>4. Technologies Used</h2>
+
+    <ul>
+        <li>Python – Main programming language.</li>
+        <li>Pandas – Data handling and analysis.</li>
+        <li>NumPy – Numerical operations.</li>
+        <li>Scikit-learn – Machine Learning algorithms.</li>
+        <li>Matplotlib – Data visualization.</li>
+        <li>Seaborn – Statistical graphs.</li>
+        <li>Flask – Web application development.</li>
+        <li>HTML and CSS – Website design.</li>
+        <li>Joblib – Saving the trained model.</li>
+    </ul>
+
+    <h2>5. Machine Learning Algorithms</h2>
+
+    <h3>Logistic Regression</h3>
+
+    <p>
+        Logistic Regression is a classification algorithm used
+        to predict whether a customer is likely to leave or stay.
+        It was selected as the final model because it achieved
+        better accuracy in our comparison.
+    </p>
+
+    <h3>Random Forest</h3>
+
+    <p>
+        Random Forest is a Machine Learning algorithm that uses
+        multiple decision trees to make predictions. It was
+        trained to compare its performance with Logistic Regression.
+    </p>
+
+    <h2>6. Data Preprocessing Techniques</h2>
+
+    <ul>
+        <li>Removal of unnecessary customer ID column.</li>
+        <li>Handling missing values.</li>
+        <li>Conversion of TotalCharges into numerical format.</li>
+        <li>One-Hot Encoding for categorical data.</li>
+        <li>StandardScaler for numerical feature scaling.</li>
+        <li>Train-Test Split for model evaluation.</li>
+    </ul>
+
+    <h2>7. Model Performance</h2>
+
+    <table border="1" cellpadding="10" cellspacing="0"
+    style="width:100%; border-collapse:collapse; color:white;">
+
+        <tr>
+            <th>Algorithm</th>
+            <th>Accuracy</th>
+            <th>ROC-AUC</th>
+        </tr>
+
+        <tr>
+            <td>Logistic Regression</td>
+            <td>80.38%</td>
+            <td>0.8359</td>
+        </tr>
+
+        <tr>
+            <td>Random Forest</td>
+            <td>76.76%</td>
+            <td>0.8146</td>
+        </tr>
+
+    </table>
+
+    <h2>8. Data Visualization</h2>
+
+    <h3>Customer Churn Distribution</h3>
+    <img src="{{ url_for('static', filename='churn_distribution.png') }}"
+    width="100%" alt="Customer Churn Distribution">
+
+    <h3>Contract Type Analysis</h3>
+    <img src="{{ url_for('static', filename='contract_churn.png') }}"
+    width="100%" alt="Contract Analysis">
+
+    <h3>Monthly Charges Analysis</h3>
+    <img src="{{ url_for('static', filename='monthly_charges.png') }}"
+    width="100%" alt="Monthly Charges">
+
+    <h3>Customer Tenure Analysis</h3>
+    <img src="{{ url_for('static', filename='tenure_churn.png') }}"
+    width="100%" alt="Tenure Analysis">
+
+    <h3>Payment Method Analysis</h3>
+    <img src="{{ url_for('static', filename='payment_churn.png') }}"
+    width="100%" alt="Payment Method Analysis">
+
+    <h3>Correlation Heatmap</h3>
+    <img src="{{ url_for('static', filename='correlation_heatmap.png') }}"
+    width="100%" alt="Correlation Heatmap">
+
+    <h2>9. Applications</h2>
+
+    <ul>
+        <li>Telecommunication companies.</li>
+        <li>Subscription-based businesses.</li>
+        <li>Online service providers.</li>
+        <li>Customer relationship management.</li>
+        <li>Customer retention planning.</li>
+    </ul>
+
+    <h2>10. Conclusion</h2>
+
+    <p>
+        This project demonstrates how Machine Learning can be used
+        to analyze customer behavior and predict customer churn.
+        It helps businesses identify customers who may leave and
+        take suitable steps to improve customer retention.
+    </p>
+
+    <a href="/" class="btn">Back to Home</a>
+
+</div>
+
+</body>
+</html>
